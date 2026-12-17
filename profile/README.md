@@ -1,8 +1,8 @@
 <p align="center">
-  <img width="100%" alt="Vibe Coding Works. 随兴工坊 · Built on vibes. Made for real needs." src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/workshop-live.svg">
+  <img width="100%" alt="Vibe Coding Works. 独立软件工坊 · Built on vibes. Made for real needs." src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/workshop-live.svg">
 </p>
 
-<h3 align="center">随兴工坊 · 凭感觉造，偏偏有用。</h3>
+<h3 align="center">独立软件工坊</h3>
 
 <p align="center">
   我给自己写点小工具。你也用的话，用户数就翻倍了。<br>
