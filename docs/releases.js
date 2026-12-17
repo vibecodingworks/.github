@@ -1,5 +1,5 @@
 // Only these project/target pairs can initiate a download.
-const projects = new Map([
+export const projects = new Map([
   ['open-clipboard', {
     name: 'Open Clipboard', icon: 'clipboard', channel: 'stable',
     packages: {
@@ -54,7 +54,7 @@ export function getTarget(key) {
   if (!project || extra.length || !Object.prototype.hasOwnProperty.call(project.packages, platform)) return;
   const [label, pattern] = project.packages[platform];
   return {
-    repo, label, pattern, name: project.name, icon: project.icon, channel: project.channel,
+    key, repo, label, pattern, name: project.name, icon: project.icon, channel: project.channel,
     releases: `https://github.com/vibecodingworks/${repo}/releases`,
   };
 }
@@ -92,4 +92,23 @@ export async function latest(target, signal) {
     if (stable || data.length < 30) break;
   }
   throw new Error('missing');
+}
+
+// Never replace a missing, ambiguous or withdrawn installer with a cached one.
+export async function resolveDownload(target, signal) {
+  try {
+    return await latest(target, signal);
+  } catch (error) {
+    if (!/^(403|429|5\d\d)$/.test(error.message) &&
+        !['AbortError', 'TypeError'].includes(error.name)) throw error;
+    const response = await fetch('./downloads.json', { credentials: 'omit', redirect: 'error' });
+    if (!response.ok) throw error;
+    const { generated, entries } = await response.json();
+    const age = Date.now() - generated;
+    if (!Number.isFinite(age) || age < -300000 || age > 86400000) throw error;
+    const entry = entries[target.key];
+    const match = entry && selectAsset(target, [entry]);
+    if (!match) throw error;
+    return { ...match, cachedAt: generated };
+  }
 }

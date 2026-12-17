@@ -1,4 +1,4 @@
-import { getTarget, latest } from './releases.js';
+import { getTarget, resolveDownload } from './releases.js';
 
 const byId = id => document.getElementById(id);
 const target = getTarget(new URLSearchParams(location.search).get('latest'));
@@ -16,13 +16,14 @@ async function download() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 10000);
   try {
-    const { asset, release, url } = await latest(target, controller.signal);
+    const { asset, release, url, cachedAt } = await resolveDownload(target, controller.signal);
     const channel = release.prerelease ? '预览版' : '稳定版';
     const size = (asset.size / 1048576).toFixed(1);
     byId('version').textContent = `${release.tag_name} · ${channel} · ${size} MiB`;
     byId('filename').textContent = asset.name;
     byId('details').hidden = false;
-    byId('status').textContent = '如果下载没有自动开始，请点击下方按钮。';
+    const source = cachedAt ? '实时查询暂不可用，已采用 ' + new Date(cachedAt).toLocaleString('zh-CN') + ' 的发布记录。' : '';
+    byId('status').textContent = source + '如果下载没有自动开始，请点击下方按钮。';
     byId('download').href = url;
     byId('download').hidden = false;
     location.replace(url);

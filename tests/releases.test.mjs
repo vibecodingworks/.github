@@ -1,7 +1,7 @@
 // Run with Node 22 or newer: node --test tests/releases.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { getTarget, selectAsset, latest } from '../docs/releases.js';
+import { getTarget, selectAsset, latest, resolveDownload } from '../docs/releases.js';
 
 const win = getTarget('opennavicat/windows-x64');
 function release(n, filename, base = win.releases) {
@@ -69,4 +69,22 @@ test('queries the next page if necessary, and handles API limits', async t => {
   });
   assert.equal((await latest(win)).release.tag_name, 'v6');
   await assert.rejects(latest(win), /403/);
+});
+
+test('uses a recent validated snapshot on rate limit only, never when a package is withdrawn', async t => {
+  let status = 403;
+  let generated = Date.now();
+  const entries = { [win.key]: release(2) };
+  t.mock.method(globalThis, 'fetch', async url => {
+    if (url === './downloads.json') return Response.json({ generated, entries });
+    return status === 200 ? Response.json([]) : new Response(null, { status });
+  });
+  assert.equal((await resolveDownload(win)).cachedAt, generated);
+  status = 200;
+  await assert.rejects(resolveDownload(win), /missing/);
+  status = 404;
+  await assert.rejects(resolveDownload(win), /404/);
+  status = 429;
+  generated -= 25 * 3600000;
+  await assert.rejects(resolveDownload(win), /429/);
 });
