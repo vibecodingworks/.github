@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192" height="160" viewBox="0 0 48 40" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+<title id="title">ScreenMesh</title><desc id="desc">Pixel art for ScreenMesh</desc>
+<defs><path id="spark" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2Z"/></defs>
+<path fill="#0b1025" d="M4 0h40v4h4v32h-4v4h-40v-4h-4v-32h4z"/>
+<path fill="#193b58" d="M4 1h40v3h3v32h-3v3h-40v-3h-3v-32h3z"/>
+<path fill="#205875" d="M1 28h5v-3h5v-4h10v-3h11v4h9v-3h6v17h-3v3H4v-3H1Z"/>
+<rect x="5" y="13" width="1" height="1" fill="#5ce5ed"/>
+<rect x="7" y="31" width="1" height="1" fill="#5ce5ed"/>
+<rect x="16" y="5" width="1" height="1" fill="#5ce5ed"/>
+<rect x="26" y="34" width="1" height="1" fill="#5ce5ed"/>
+<rect x="39" y="28" width="1" height="1" fill="#5ce5ed"/>
+<rect x="33" y="6" width="1" height="1" fill="#5ce5ed"/>
+<rect x="43" y="18" width="1" height="1" fill="#5ce5ed"/>
+<use xlink:href="#spark" x="6" y="7" fill="#fff3d9"/>
+<use xlink:href="#spark" x="41" y="9" fill="#5ce5ed"/>
+<rect x="11" y="33" width="26" height="2" fill="#0b1025" opacity=".5"/>
+<rect x="13" y="20" width="6" height="4" fill="#0b1025"/>
+<rect x="11" y="23" width="10" height="2" fill="#0b1025"/>
+<rect x="14" y="21" width="4" height="2" fill="#9aa2bf"/>
+<rect x="12" y="23" width="8" height="1" fill="#fff3d9"/>
+<path fill="#0b1025" d="M8 6h16v2h2v12h-2v2h-16v-2h-2v-12h2z"/>
+<path fill="#a4aec3" d="M8 7h16v1h1v12h-1v1h-16v-1h-1v-12h1z"/>
+<rect x="8" y="7" width="16" height="13" fill="#fff3d9"/>
+<rect x="8" y="8" width="16" height="11" fill="#0b1025"/>
+<rect x="9" y="9" width="14" height="9" fill="#2476ac"/>
+<path fill="#6be6cf" d="M9 16h2v-2h2v-2h2v2h2v2h1v-1h1v-2h2v2h2v3h-14Z"/>
+<rect x="17" y="10" width="2" height="2" fill="#fff3d9"/>
+<rect x="29" y="30" width="6" height="4" fill="#0b1025"/>
+<rect x="27" y="33" width="10" height="2" fill="#0b1025"/>
+<rect x="30" y="31" width="4" height="2" fill="#9aa2bf"/>
+<rect x="28" y="33" width="8" height="1" fill="#fff3d9"/>
+<path fill="#0b1025" d="M24 16h16v2h2v12h-2v2h-16v-2h-2v-12h2z"/>
+<path fill="#a4aec3" d="M24 17h16v1h1v12h-1v1h-16v-1h-1v-12h1z"/>
+<rect x="24" y="17" width="16" height="13" fill="#fff3d9"/>
+<rect x="24" y="18" width="16" height="11" fill="#0b1025"/>
+<rect x="25" y="19" width="14" height="9" fill="#6a4a98"/>
+<path fill="#ffa065" d="M25 26h2v-2h2v-2h2v2h2v2h1v-1h1v-2h2v2h2v3h-14Z"/>
+<rect x="33" y="20" width="2" height="2" fill="#fff3d9"/>
+<path fill="#75fbef" d="M28 9h8v2h2v4h-2v-3h-2v-1h-6ZM19 31h-7v-2h-2v-3h2v2h2v1h5Z"/>
+</svg>

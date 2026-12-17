@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192" height="160" viewBox="0 0 48 40" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+<title id="title">OpenNavicat</title><desc id="desc">Pixel art for OpenNavicat</desc>
+<defs><path id="spark" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2Z"/></defs>
+<path fill="#0b1025" d="M4 0h40v4h4v32h-4v4h-40v-4h-4v-32h4z"/>
+<path fill="#303666" d="M4 1h40v3h3v32h-3v3h-40v-3h-3v-32h3z"/>
+<path fill="#514879" d="M1 28h5v-3h5v-4h10v-3h11v4h9v-3h6v17h-3v3H4v-3H1Z"/>
+<rect x="5" y="13" width="1" height="1" fill="#d2a2ff"/>
+<rect x="7" y="31" width="1" height="1" fill="#d2a2ff"/>
+<rect x="16" y="5" width="1" height="1" fill="#d2a2ff"/>
+<rect x="26" y="34" width="1" height="1" fill="#d2a2ff"/>
+<rect x="39" y="28" width="1" height="1" fill="#d2a2ff"/>
+<rect x="33" y="6" width="1" height="1" fill="#d2a2ff"/>
+<rect x="43" y="18" width="1" height="1" fill="#d2a2ff"/>
+<use xlink:href="#spark" x="6" y="7" fill="#fff3d9"/>
+<use xlink:href="#spark" x="41" y="9" fill="#d2a2ff"/>
+<rect x="11" y="33" width="26" height="2" fill="#0b1025" opacity=".5"/>
+<path fill="#0b1025" d="M11 25h2v-2h4v-1h13v1h4v2h2v8h-2v2h-4v1H17v-1h-4v-2h-2Z"/>
+<path fill="#9361d4" d="M13 27h21v5h-2v1h-4v1h-9v-1h-4v-1h-2Z"/>
+<rect x="15" y="29" width="3" height="3" fill="#efc7ff"/>
+<rect x="18" y="29" width="7" height="4" fill="#b88aff"/>
+<rect x="30" y="29" width="2" height="2" fill="#ffe7a3"/>
+<path fill="#0b1025" d="M11 17h2v-2h4v-1h13v1h4v2h2v8h-2v2h-4v1H17v-1h-4v-2h-2Z"/>
+<path fill="#9361d4" d="M13 19h21v5h-2v1h-4v1h-9v-1h-4v-1h-2Z"/>
+<rect x="15" y="21" width="3" height="3" fill="#efc7ff"/>
+<rect x="18" y="21" width="7" height="4" fill="#b88aff"/>
+<rect x="30" y="21" width="2" height="2" fill="#ffe7a3"/>
+<path fill="#0b1025" d="M11 9h2v-2h4v-1h13v1h4v2h2v8h-2v2h-4v1H17v-1h-4v-2h-2Z"/>
+<path fill="#9361d4" d="M13 11h21v5h-2v1h-4v1h-9v-1h-4v-1h-2Z"/>
+<rect x="15" y="13" width="3" height="3" fill="#efc7ff"/>
+<rect x="18" y="13" width="7" height="4" fill="#b88aff"/>
+<rect x="30" y="13" width="2" height="2" fill="#ffe7a3"/>
+<path fill="#efcaff" d="M13 9h3V8h14v1h4v2h-4v1H16v-1h-3Z"/>
+<path fill="#0b1025" d="M34 27h4v4h-4zM35 28h4v4h-4zM36 29h4v4h-4zM37 30h4v4h-4zM38 31h4v4h-4zM39 32h4v4h-4zM40 33h4v4h-4z"/>
+<path fill="#ffb430" d="M35 28h2v2h-2zM36 29h2v2h-2zM37 30h2v2h-2zM38 31h2v2h-2zM39 32h2v2h-2zM40 33h2v2h-2z"/>
+<path fill="#0b1025" d="M31 18h3v1h-3zM29 19h7v1h-7zM27 20h11v1h-11zM27 21h11v1h-11zM26 22h13v1h-13zM26 23h13v1h-13zM25 24h15v1h-15zM25 25h15v1h-15zM25 26h15v1h-15zM26 27h13v1h-13zM26 28h13v1h-13zM27 29h11v1h-11zM27 30h11v1h-11zM29 31h7v1h-7zM31 32h3v1h-3z"/>
+<path fill="#fff3d9" d="M31 20h3v1h-3zM29 21h7v1h-7zM28 22h9v1h-9zM28 23h9v1h-9zM27 24h11v1h-11zM27 25h11v1h-11zM27 26h11v1h-11zM28 27h9v1h-9zM28 28h9v1h-9zM29 29h7v1h-7zM31 30h3v1h-3z"/>
+<path fill="#349ac4" d="M31 21h3v1h-3zM30 22h5v1h-5zM29 23h7v1h-7zM28 24h9v1h-9zM28 25h9v1h-9zM28 26h9v1h-9zM29 27h7v1h-7zM30 28h5v1h-5zM31 29h3v1h-3z"/>
+<path fill="#beffff" d="M29 26v-3h1v-1h3v1h-2v1h-1v2Z"/>
+</svg>
