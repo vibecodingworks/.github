@@ -57,8 +57,10 @@
         <sub>A desktop client for SQL and MongoDB.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opennavicat/releases">预览 · Preview&nbsp;↗</a><br>
-        <sub>macOS · Windows · Linux</sub>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-amd64-setup.exe" title="下载 Windows x64 · EXE · 43.3 MiB">Windows x64</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-arm64-setup.exe" title="下载 Windows ARM64 · EXE · 34.4 MiB">ARM64</a><br>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-amd64.dmg" title="下载 macOS Intel · DMG · 51.2 MiB">macOS Intel</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 50.3 MiB">Apple 芯片</a><br>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-amd64.deb" title="下载 Linux x64 · DEB · 75.0 MiB">Linux x64</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-arm64.deb" title="下载 Linux ARM64 · DEB · 73.6 MiB">ARM64</a> <sub>DEB</sub><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/opennavicat/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -69,8 +71,9 @@
         <sub>A Go IDE with gopls and Delve built in.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opengoland/releases">预览 · Preview&nbsp;↗</a><br>
-        <sub>macOS · Windows</sub>
+        <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-windows-x64-setup.exe" title="下载 Windows x64 · EXE · 830.9 MiB">Windows x64</a><br>
+        <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-macos-x64.dmg" title="下载 macOS Intel · DMG · 972.2 MiB">macOS Intel</a> · <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 978.2 MiB">Apple 芯片</a><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/opengoland/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -81,8 +84,9 @@
         <sub>A Python IDE with notebooks and SQL.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/openpycharm/releases">预览 · Preview&nbsp;↗</a><br>
-        <sub>macOS (ARM64) · Windows</sub>
+        <a href="https://github.com/vibecodingworks/openpycharm/releases/download/v0.1.0-dev.4/OpenPyCharm-0.1.0-dev.4-windows-x64-setup.exe" title="下载 Windows x64 · EXE · 616.4 MiB">Windows x64</a><br>
+        <a href="https://github.com/vibecodingworks/openpycharm/releases/download/v0.1.0-dev.4/OpenPyCharm-0.1.0-dev.4-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 711.1 MiB">macOS Apple 芯片</a><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/openpycharm/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
   </tbody>
