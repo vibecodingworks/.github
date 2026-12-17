@@ -29,6 +29,8 @@ export const projects = new Map([
       'macos-arm64': ['macOS · Apple 芯片', /^OpenNavicat-[\w.+-]+-macos-arm64\.dmg$/i],
       'linux-x64': ['Linux x64 · DEB', /^OpenNavicat-[\w.+-]+-linux-(?:amd64|x64)\.deb$/i],
       'linux-arm64': ['Linux ARM64 · DEB', /^OpenNavicat-[\w.+-]+-linux-arm64\.deb$/i],
+      'checksums': ['SHA-256', /^SHA256SUMS$/],
+      'build-manifests': ['构建与安装验证清单', /^build-manifests\.json$/],
     },
   }],
   ['opengoland', {
@@ -37,6 +39,7 @@ export const projects = new Map([
       'windows-x64': ['Windows x64', /^open-?Goland-[\w.+-]+-windows-(?:x64|amd64)-setup\.exe$/i],
       'macos-x64': ['macOS · Intel', /^open-?Goland-[\w.+-]+-macos-(?:x64|amd64)\.dmg$/i],
       'macos-arm64': ['macOS · Apple 芯片', /^open-?Goland-[\w.+-]+-macos-arm64\.dmg$/i],
+      'checksums': ['SHA-256', /^SHA256SUMS$/],
     },
   }],
   ['openpycharm', {
@@ -44,6 +47,7 @@ export const projects = new Map([
     packages: {
       'windows-x64': ['Windows x64', /^OpenPyCharm-[\w.+-]+-windows-(?:x64|amd64)-setup\.exe$/i],
       'macos-arm64': ['macOS · Apple 芯片', /^OpenPyCharm-[\w.+-]+-macos-arm64\.dmg$/i],
+      'checksums': ['SHA-256', /^SHA256SUMS\.txt$/],
     },
   }],
 ]);

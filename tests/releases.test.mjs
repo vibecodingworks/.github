@@ -88,3 +88,20 @@ test('uses a recent validated snapshot on rate limit only, never when a package 
   generated -= 25 * 3600000;
   await assert.rejects(resolveDownload(win), /429/);
 });
+
+test('matches only the exact checksum and build manifest names for each project', () => {
+  const names = {
+    'opennavicat/checksums': 'SHA256SUMS',
+    'opennavicat/build-manifests': 'build-manifests.json',
+    'opengoland/checksums': 'SHA256SUMS',
+    'openpycharm/checksums': 'SHA256SUMS.txt',
+  };
+  for (const [key, name] of Object.entries(names)) {
+    const target = getTarget(key);
+    const files = [release(2, name, target.releases), release(3, name + '.sig', target.releases)];
+    assert.equal(selectAsset(target, files).asset.name, name);
+    assert.equal(selectAsset(target, [files[1]]), undefined);
+  }
+  assert.equal(getTarget('opengoland/build-manifests'), undefined);
+  assert.equal(getTarget('openpycharm/build-manifests'), undefined);
+});
