@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src https://raw.githubusercontent.com">
+  <title>下载 · Vibe Coding Works.</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <a class="brand" href="https://github.com/vibecodingworks">Vibe Coding Works<span>.</span></a>
+    <section>
+      <header>
+        <img id="icon" alt="" width="72" height="60" hidden>
+        <div>
+          <h1 id="project">独立软件工坊</h1>
+          <div id="platform">GitHub Releases</div>
+        </div>
+      </header>
+      <div id="details" hidden>
+        <div id="version"></div>
+        <div id="filename"></div>
+      </div>
+      <p role="status" id="status">请从工坊主页选择要下载的系统和芯片。</p>
+      <noscript>自动下载需要 JavaScript。你也可以到项目的 Releases 页手动下载。</noscript>
+      <a class="button" id="download" hidden>手动下载 ↓</a>
+      <a class="button" id="retry" hidden href="">重新尝试</a>
+    </section>
+    <footer>
+      <a href="https://github.com/vibecodingworks">← 返回工坊</a>
+      <a id="releases" hidden>所有版本 ↗</a>
+    </footer>
+  </main>
+</body>
+</html>
