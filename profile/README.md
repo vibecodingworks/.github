@@ -27,15 +27,15 @@
       </td>
     </tr>
     <tr>
-      <td align="center" width="105"><a href="https://github.com/vibecodingworks/screenmesh"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/screenmesh.svg" alt="ScreenMesh"></a><br><sub><a href="https://github.com/vibecodingworks/screenmesh/blob/main/docs/images/screenmesh.png">截图&nbsp;↗</a></sub></td>
+      <td align="center" width="105"><a href="https://github.com/vibecodingworks/screenmesh"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/screenmesh.svg" alt="ScreenMesh"></a><br><sub><a href="https://github.com/vibecodingworks/screenmesh/blob/v0.5.0-rc.1/docs/images/screenmesh.png">截图&nbsp;↗</a></sub></td>
       <td width="516">
         <strong><a href="https://github.com/vibecodingworks/screenmesh">ScreenMesh</a></strong><br>
-        通过自己的 SSH 中转机，连回家里的 Mac。<br>
-        <sub>Screen sharing over your own SSH relay.</sub>
+        通过自建 SSH 中转，连 Windows 用 RDP，连 Mac 用屏幕共享。<br>
+        <sub>Windows RDP and Mac screen sharing over your own SSH relay.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/screenmesh/releases/latest">macOS ↗</a><br>
-        <a href="https://github.com/vibecodingworks/screenmesh/releases?q=windows">Windows 预览&nbsp;↗</a>
+        <a href="https://github.com/vibecodingworks/screenmesh/releases/latest">macOS 稳定版&nbsp;↗</a><br>
+        <a href="https://github.com/vibecodingworks/screenmesh/releases/tag/v0.5.0-rc.1">Windows + macOS 预览&nbsp;↗</a>
       </td>
     </tr>
     <tr>
