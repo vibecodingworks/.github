@@ -33,7 +33,7 @@
         <sub>Search and paste text, images and files from clipboard history.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/open-clipboard-for-windows/releases">Windows x64 探索版&nbsp;↗</a><br>
+        <a href="https://github.com/vibecodingworks/open-clipboard-for-windows/releases/latest">Windows x64 探索版&nbsp;↗</a><br>
         <sub>MSI 安装包 · 免安装 ZIP</sub>
       </td>
     </tr>
@@ -46,7 +46,7 @@
       </td>
       <td width="236">
         <a href="https://github.com/vibecodingworks/screenmesh/releases/latest">macOS 稳定版&nbsp;↗</a><br>
-        <a href="https://github.com/vibecodingworks/screenmesh/releases/tag/v0.5.0-rc.1">Windows + macOS 预览&nbsp;↗</a>
+        <a href="https://github.com/vibecodingworks/screenmesh/releases" title="在预览版的 Assets 中选择 Windows EXE 或 macOS DMG">Windows + macOS 预览&nbsp;↗</a>
       </td>
     </tr>
     <tr>
@@ -57,10 +57,10 @@
         <sub>A desktop client for SQL and MongoDB.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-amd64-setup.exe" title="下载 Windows x64 · EXE · 43.3 MiB">Windows x64</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-windows-arm64-setup.exe" title="下载 Windows ARM64 · EXE · 34.4 MiB">ARM64</a><br>
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-amd64.dmg" title="下载 macOS Intel · DMG · 51.2 MiB">macOS Intel</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 50.3 MiB">Apple 芯片</a><br>
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-amd64.deb" title="下载 Linux x64 · DEB · 75.0 MiB">Linux x64</a> · <a href="https://github.com/vibecodingworks/opennavicat/releases/download/v0.13.2/OpenNavicat-0.13.2-linux-arm64.deb" title="下载 Linux ARM64 · DEB · 73.6 MiB">ARM64</a> <sub>DEB</sub><br>
-        <sub>预览版 · <a href="https://github.com/vibecodingworks/opennavicat/releases">发布记录&nbsp;↗</a></sub>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 windows-amd64 或 windows-arm64 的 EXE 文件">Windows x64 · ARM64&nbsp;↗</a> <sub>EXE</sub><br>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 macos-amd64 或 macos-arm64 的 DMG 文件">macOS Intel · Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
+        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 linux-amd64 或 linux-arm64 的 DEB 文件">Linux x64 · ARM64&nbsp;↗</a> <sub>DEB</sub><br>
+        <sub>预览版 · 在 Assets 中选择安装包</sub>
       </td>
     </tr>
     <tr>
@@ -71,9 +71,9 @@
         <sub>A Go IDE with gopls and Delve built in.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-windows-x64-setup.exe" title="下载 Windows x64 · EXE · 830.9 MiB">Windows x64</a><br>
-        <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-macos-x64.dmg" title="下载 macOS Intel · DMG · 972.2 MiB">macOS Intel</a> · <a href="https://github.com/vibecodingworks/opengoland/releases/download/v0.1.0-preview.20261213.1/open-Goland-0.1.0-preview.20261213.1-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 978.2 MiB">Apple 芯片</a><br>
-        <sub>预览版 · <a href="https://github.com/vibecodingworks/opengoland/releases">发布记录&nbsp;↗</a></sub>
+        <a href="https://github.com/vibecodingworks/opengoland/releases/latest" title="在 Assets 中选择 windows-x64 的 EXE 文件">Windows x64&nbsp;↗</a> <sub>EXE</sub><br>
+        <a href="https://github.com/vibecodingworks/opengoland/releases/latest" title="在 Assets 中选择 macos-x64 或 macos-arm64 的 DMG 文件">macOS Intel · Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
+        <sub>预览版 · 在 Assets 中选择安装包</sub>
       </td>
     </tr>
     <tr>
@@ -84,9 +84,9 @@
         <sub>A Python IDE with notebooks and SQL.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/openpycharm/releases/download/v0.1.0-dev.4/OpenPyCharm-0.1.0-dev.4-windows-x64-setup.exe" title="下载 Windows x64 · EXE · 616.4 MiB">Windows x64</a><br>
-        <a href="https://github.com/vibecodingworks/openpycharm/releases/download/v0.1.0-dev.4/OpenPyCharm-0.1.0-dev.4-macos-arm64.dmg" title="下载 macOS Apple 芯片 · DMG · 711.1 MiB">macOS Apple 芯片</a><br>
-        <sub>预览版 · <a href="https://github.com/vibecodingworks/openpycharm/releases">发布记录&nbsp;↗</a></sub>
+        <a href="https://github.com/vibecodingworks/openpycharm/releases/latest" title="在 Assets 中选择 windows-x64 的 EXE 文件">Windows x64&nbsp;↗</a> <sub>EXE</sub><br>
+        <a href="https://github.com/vibecodingworks/openpycharm/releases/latest" title="在 Assets 中选择 macos-arm64 的 DMG 文件">macOS Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
+        <sub>预览版 · 在 Assets 中选择安装包</sub>
       </td>
     </tr>
   </tbody>
