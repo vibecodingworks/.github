@@ -19,11 +19,22 @@
       <td width="516">
         <strong><a href="https://github.com/vibecodingworks/open-clipboard">Open Clipboard</a></strong><br>
         用 <kbd>⇧⌘V</kbd> 找回上上次复制的内容。<br>
-        <sub>Searchable clipboard history.</sub>
+        <sub>Searchable clipboard history for macOS.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/open-clipboard/releases/latest">macOS ↗</a><br>
-        <a href="https://github.com/vibecodingworks/open-clipboard/releases?q=windows">Windows 预览&nbsp;↗</a>
+        <a href="https://github.com/vibecodingworks/open-clipboard/releases/latest">macOS&nbsp;↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="105"><a href="https://github.com/vibecodingworks/open-clipboard-for-windows"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/clipboard-windows.svg" alt="Open Clipboard for Windows"></a><br><sub><a href="https://github.com/vibecodingworks/open-clipboard-for-windows/blob/main/Docs/tour.png">Demo&nbsp;↗</a></sub></td>
+      <td width="516">
+        <strong><a href="https://github.com/vibecodingworks/open-clipboard-for-windows">Open Clipboard for Windows</a></strong><br>
+        按 <kbd>Ctrl+Alt+V</kbd> 搜文字、图片和文件，回车粘贴。<br>
+        <sub>Search and paste text, images and files from clipboard history.</sub>
+      </td>
+      <td width="236">
+        <a href="https://github.com/vibecodingworks/open-clipboard-for-windows/releases">Windows x64 探索版&nbsp;↗</a><br>
+        <sub>MSI 安装包 · 免安装 ZIP</sub>
       </td>
     </tr>
     <tr>

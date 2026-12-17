@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192" height="160" viewBox="0 0 48 40" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+<title id="title">Open Clipboard for Windows</title><desc id="desc">Pixel art for Open Clipboard for Windows</desc>
+<defs><path id="spark" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2Z"/></defs>
+<path fill="#0b1025" d="M4 0h40v4h4v32h-4v4h-40v-4h-4v-32h4z"/>
+<path fill="#28274f" d="M4 1h40v3h3v32h-3v3h-40v-3h-3v-32h3z"/>
+<path fill="#463883" d="M1 28h5v-3h5v-4h10v-3h11v4h9v-3h6v17h-3v3H4v-3H1Z"/>
+<rect x="5" y="13" width="1" height="1" fill="#8cf3db"/>
+<rect x="7" y="31" width="1" height="1" fill="#8cf3db"/>
+<rect x="16" y="5" width="1" height="1" fill="#8cf3db"/>
+<rect x="26" y="34" width="1" height="1" fill="#8cf3db"/>
+<rect x="39" y="28" width="1" height="1" fill="#8cf3db"/>
+<rect x="33" y="6" width="1" height="1" fill="#8cf3db"/>
+<rect x="43" y="18" width="1" height="1" fill="#8cf3db"/>
+<use xlink:href="#spark" x="6" y="7" fill="#fff3d9"/>
+<use xlink:href="#spark" x="41" y="9" fill="#8cf3db"/>
+<rect x="11" y="33" width="26" height="2" fill="#0b1025" opacity=".5"/>
+<path fill="#0b1025" d="M12 11h17v2h2v17h-2v2h-17v-2h-2v-17h2z"/>
+<rect x="12" y="13" width="17" height="17" fill="#6250c6"/>
+<rect x="12" y="13" width="2" height="16" fill="#938afc"/>
+<path fill="#0b1025" d="M17 7h18v2h2v22h-2v2h-18v-2h-2v-22h2z"/>
+<path fill="#7864f5" d="M18 9h16v1h1v20h-1v1h-16v-1h-1v-20h1z"/>
+<rect x="18" y="9" width="16" height="1" fill="#bcb6ff"/>
+<rect x="19" y="12" width="14" height="17" fill="#392986"/>
+<rect x="19" y="12" width="13" height="16" fill="#f6f5ff"/>
+<rect x="20" y="7" width="12" height="6" fill="#0b1025"/>
+<rect x="23" y="5" width="6" height="2" fill="#0b1025"/>
+<rect x="22" y="9" width="8" height="2" fill="#66dfcf"/>
+<rect x="24" y="7" width="4" height="2" fill="#b4ffec"/>
+<rect x="21" y="16" width="9" height="1" fill="#584bc7"/>
+<rect x="21" y="19" width="7" height="1" fill="#584bc7"/>
+<rect x="21" y="22" width="6" height="1" fill="#584bc7"/>
+<path fill="#0b1025" d="M28 21h10v2h2v10h-2v2h-10v-2h-2v-10h2z"/>
+<path fill="#5148d6" d="M28 22h10v1h1v10h-1v1h-10v-1h-1v-10h1z"/>
+<rect x="28" y="23" width="4" height="4" fill="#92f5e6"/>
+<rect x="28" y="29" width="4" height="4" fill="#92f5e6"/>
+<rect x="34" y="23" width="4" height="4" fill="#92f5e6"/>
+<rect x="34" y="29" width="4" height="4" fill="#92f5e6"/>
+</svg>
