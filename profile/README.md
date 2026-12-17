@@ -11,7 +11,7 @@
 
 <table>
   <thead>
-    <tr><th colspan="2" align="left">作品 · Projects</th><th align="left">下载 · Releases</th></tr>
+    <tr><th colspan="2" align="left">作品 · Projects</th><th align="left">下载 · Downloads</th></tr>
   </thead>
   <tbody>
     <tr>
@@ -22,7 +22,8 @@
         <sub>Searchable clipboard history for macOS.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/open-clipboard/releases/latest">macOS&nbsp;↗</a>
+        <a href="https://vibecodingworks.github.io/.github/?latest=open-clipboard/macos" title="下载 macOS 通用版 · ZIP">macOS 通用版</a><br>
+        <sub><a href="https://github.com/vibecodingworks/open-clipboard/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -33,8 +34,8 @@
         <sub>Search and paste text, images and files from clipboard history.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/open-clipboard-for-windows/releases/latest">Windows x64 探索版&nbsp;↗</a><br>
-        <sub>MSI 安装包 · 免安装 ZIP</sub>
+        <a href="https://vibecodingworks.github.io/.github/?latest=open-clipboard-for-windows/windows-x64" title="下载 Windows x64 · MSI 安装包">Windows x64</a> · <a href="https://vibecodingworks.github.io/.github/?latest=open-clipboard-for-windows/windows-x64-zip" title="下载 Windows x64 · 免安装 ZIP">免安装 ZIP</a><br>
+        <sub>探索版 · <a href="https://github.com/vibecodingworks/open-clipboard-for-windows/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -45,8 +46,9 @@
         <sub>Windows RDP and Mac screen sharing over your own SSH relay.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/screenmesh/releases/latest">macOS 稳定版&nbsp;↗</a><br>
-        <a href="https://github.com/vibecodingworks/screenmesh/releases" title="在预览版的 Assets 中选择 Windows EXE 或 macOS DMG">Windows + macOS 预览&nbsp;↗</a>
+        <a href="https://github.com/vibecodingworks/screenmesh/releases/latest/download/ScreenMesh-macOS-Universal.dmg" title="下载 macOS 稳定版 · DMG">macOS 稳定版</a><br>
+        <a href="https://vibecodingworks.github.io/.github/?latest=screenmesh/windows-x64-preview" title="下载 Windows x64 预览版 · EXE">Windows x64</a> · <a href="https://vibecodingworks.github.io/.github/?latest=screenmesh/macos-preview" title="下载 macOS 预览版 · DMG">macOS</a> <sub>预览版</sub><br>
+        <sub><a href="https://github.com/vibecodingworks/screenmesh/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -57,10 +59,10 @@
         <sub>A desktop client for SQL and MongoDB.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 windows-amd64 或 windows-arm64 的 EXE 文件">Windows x64 · ARM64&nbsp;↗</a> <sub>EXE</sub><br>
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 macos-amd64 或 macos-arm64 的 DMG 文件">macOS Intel · Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
-        <a href="https://github.com/vibecodingworks/opennavicat/releases/latest" title="在 Assets 中选择 linux-amd64 或 linux-arm64 的 DEB 文件">Linux x64 · ARM64&nbsp;↗</a> <sub>DEB</sub><br>
-        <sub>预览版 · 在 Assets 中选择安装包</sub>
+        <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/windows-x64" title="下载 Windows x64 · EXE">Windows x64</a> · <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/windows-arm64" title="下载 Windows ARM64 · EXE">ARM64</a><br>
+        <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/macos-x64" title="下载 macOS Intel · DMG">macOS Intel</a> · <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/macos-arm64" title="下载 macOS Apple 芯片 · DMG">Apple 芯片</a><br>
+        <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/linux-x64" title="下载 Linux x64 · DEB">Linux x64</a> · <a href="https://vibecodingworks.github.io/.github/?latest=opennavicat/linux-arm64" title="下载 Linux ARM64 · DEB">ARM64</a> <sub>DEB</sub><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/opennavicat/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -71,9 +73,9 @@
         <sub>A Go IDE with gopls and Delve built in.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/opengoland/releases/latest" title="在 Assets 中选择 windows-x64 的 EXE 文件">Windows x64&nbsp;↗</a> <sub>EXE</sub><br>
-        <a href="https://github.com/vibecodingworks/opengoland/releases/latest" title="在 Assets 中选择 macos-x64 或 macos-arm64 的 DMG 文件">macOS Intel · Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
-        <sub>预览版 · 在 Assets 中选择安装包</sub>
+        <a href="https://vibecodingworks.github.io/.github/?latest=opengoland/windows-x64" title="下载 Windows x64 · EXE">Windows x64</a><br>
+        <a href="https://vibecodingworks.github.io/.github/?latest=opengoland/macos-x64" title="下载 macOS Intel · DMG">macOS Intel</a> · <a href="https://vibecodingworks.github.io/.github/?latest=opengoland/macos-arm64" title="下载 macOS Apple 芯片 · DMG">Apple 芯片</a><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/opengoland/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
     <tr>
@@ -84,9 +86,9 @@
         <sub>A Python IDE with notebooks and SQL.</sub>
       </td>
       <td width="236">
-        <a href="https://github.com/vibecodingworks/openpycharm/releases/latest" title="在 Assets 中选择 windows-x64 的 EXE 文件">Windows x64&nbsp;↗</a> <sub>EXE</sub><br>
-        <a href="https://github.com/vibecodingworks/openpycharm/releases/latest" title="在 Assets 中选择 macos-arm64 的 DMG 文件">macOS Apple 芯片&nbsp;↗</a> <sub>DMG</sub><br>
-        <sub>预览版 · 在 Assets 中选择安装包</sub>
+        <a href="https://vibecodingworks.github.io/.github/?latest=openpycharm/windows-x64" title="下载 Windows x64 · EXE">Windows x64</a><br>
+        <a href="https://vibecodingworks.github.io/.github/?latest=openpycharm/macos-arm64" title="下载 macOS Apple 芯片 · DMG">macOS Apple 芯片</a><br>
+        <sub>预览版 · <a href="https://github.com/vibecodingworks/openpycharm/releases">发布记录&nbsp;↗</a></sub>
       </td>
     </tr>
   </tbody>
