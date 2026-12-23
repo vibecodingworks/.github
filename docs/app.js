@@ -9,7 +9,7 @@ async function download() {
   byId('platform').textContent = target.label;
   byId('releases').href = target.releases;
   byId('releases').hidden = false;
-  byId('icon').src = `https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/${target.icon}.svg`;
+  byId('icon').src = target.iconUrl;
   byId('icon').onload = () => { byId('icon').hidden = false; };
   byId('status').textContent = '正在查找最新文件…';
 

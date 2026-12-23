@@ -1,5 +1,13 @@
 // Only these project/target pairs can initiate a download.
 export const projects = new Map([
+  ['macubernetes', {
+    name: 'Macubernetes', channel: 'preview',
+    iconUrl: 'https://raw.githubusercontent.com/vibecodingworks/macubernetes/main/docs/macubernetes.png',
+    packages: {
+      'macos-arm64': ['macOS · Apple 芯片', /^Macubernetes-[\w.+-]+-macOS-arm64\.dmg$/i],
+      'macos-x64': ['macOS · Intel', /^Macubernetes-[\w.+-]+-macOS-x86_64\.dmg$/i],
+    },
+  }],
   ['open-clipboard', {
     name: 'Open Clipboard', icon: 'clipboard', channel: 'stable',
     packages: {
@@ -58,7 +66,8 @@ export function getTarget(key) {
   if (!project || extra.length || !Object.prototype.hasOwnProperty.call(project.packages, platform)) return;
   const [label, pattern] = project.packages[platform];
   return {
-    key, repo, label, pattern, name: project.name, icon: project.icon, channel: project.channel,
+    key, repo, label, pattern, name: project.name, channel: project.channel,
+    iconUrl: project.iconUrl ?? `https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/${project.icon}.svg`,
     releases: `https://github.com/vibecodingworks/${repo}/releases`,
   };
 }

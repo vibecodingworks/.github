@@ -37,6 +37,18 @@ test('does not confuse architectures, OSes, checksums, failed uploads or incompl
   assert.equal(selectAsset(getTarget('opennavicat/macos-x64'), releases).release.tag_name, 'v5');
 });
 
+test('selects the Macubernetes preview DMG for each Mac architecture', () => {
+  const apple = getTarget('macubernetes/macos-arm64');
+  const intel = getTarget('macubernetes/macos-x64');
+  const armDmg = release(5, 'Macubernetes-0.4.0-rc.5-macOS-arm64.dmg', apple.releases);
+  const intelDmg = release(5, 'Macubernetes-0.4.0-rc.5-macOS-x86_64.dmg', intel.releases);
+  const newerStable = release(6, 'Macubernetes-0.4.0-macOS-arm64.dmg', apple.releases);
+  const releases = [{ ...armDmg, assets: [...armDmg.assets, ...intelDmg.assets] },
+    { ...newerStable, prerelease: false }];
+  assert.equal(selectAsset(apple, releases).asset, armDmg.assets[0]);
+  assert.equal(selectAsset(intel, releases).asset, intelDmg.assets[0]);
+});
+
 test('accepts GitHub percent-encoding for build metadata', () => {
   const build = release(1, 'OpenNavicat-1+2-windows-amd64-setup.exe');
   build.assets[0].browser_download_url = build.assets[0].browser_download_url.replace('+', '%2B');
