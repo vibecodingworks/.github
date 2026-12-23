@@ -15,11 +15,12 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center" width="105"><a href="https://github.com/vibecodingworks/macubernetes"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/macubernetes/main/docs/macubernetes.png" alt="Macubernetes"></a><br><sub><a href="https://github.com/vibecodingworks/macubernetes/blob/v0.4.0-rc.5/docs/screenshots/pod-workspace.png">截图&nbsp;↗</a></sub></td>
+      <td align="center" width="105"><a href="https://github.com/vibecodingworks/macubernetes"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/macubernetes/main/docs/macubernetes.png" alt="Macubernetes"></a><br><sub><a href="https://vibecodingworks.github.io/macubernetes/#preview">界面预览&nbsp;↗</a></sub></td>
       <td width="516">
-        <strong><a href="https://github.com/vibecodingworks/macubernetes">Macubernetes</a></strong><br>
-        从 Mac 直连或经 SSH 跳板机接入 Kubernetes 集群，同屏查看 Pod YAML 和实时日志。<br>
-        <sub>A native macOS Kubernetes client with per-cluster SSH tunnels and Pod YAML alongside live logs.</sub>
+        <strong><a href="https://github.com/vibecodingworks/macubernetes">Macubernetes</a></strong> · <a href="https://vibecodingworks.github.io/macubernetes/">官网&nbsp;↗</a><br>
+        精美的 macOS 原生界面，响应迅速，操作丝滑。<br>
+        在我心里，这是 K8s 驾驶员在 Mac 上最好用的可视化工具，<strong>没有之一。</strong><br>
+        <sub>A fast, beautifully crafted <a href="https://vibecodingworks.github.io/macubernetes/en/">native Kubernetes GUI for Mac</a>. My favorite, bar none.</sub>
       </td>
       <td width="236">
         <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-arm64" title="下载 macOS Apple 芯片 · DMG">macOS Apple 芯片</a> · <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-x64" title="下载 macOS Intel · DMG">Intel</a><br>
