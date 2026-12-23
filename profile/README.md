@@ -19,8 +19,8 @@
       <td width="516">
         <strong><a href="https://github.com/vibecodingworks/macubernetes">Macubernetes</a></strong> · <a href="https://vibecodingworks.github.io/macubernetes/">官网&nbsp;↗</a><br>
         精美的 macOS 原生界面，响应迅速，操作丝滑。<br>
-        在我心里，这是 K8s 驾驶员在 Mac 上最好用的可视化工具，<strong>没有之一。</strong><br>
-        <sub>A fast, beautifully crafted <a href="https://vibecodingworks.github.io/macubernetes/en/">native Kubernetes GUI for Mac</a>. My favorite, bar none.</sub>
+        这是 K8s 驾驶员在 Mac 上最好用的可视化工具，<strong>没有之一。</strong><br>
+        <sub>A fast, beautifully crafted <a href="https://vibecodingworks.github.io/macubernetes/en/">native Kubernetes GUI for Mac</a>. The best, bar none.</sub>
       </td>
       <td width="236">
         <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-arm64" title="下载 macOS Apple 芯片 · DMG">macOS Apple 芯片</a> · <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-x64" title="下载 macOS Intel · DMG">Intel</a><br>
