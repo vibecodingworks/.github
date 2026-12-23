@@ -15,6 +15,18 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center" width="105"><a href="https://github.com/vibecodingworks/macubernetes"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/macubernetes/main/docs/macubernetes.png" alt="Macubernetes"></a><br><sub><a href="https://github.com/vibecodingworks/macubernetes/blob/v0.4.0-rc.5/docs/screenshots/pod-workspace.png">截图&nbsp;↗</a></sub></td>
+      <td width="516">
+        <strong><a href="https://github.com/vibecodingworks/macubernetes">Macubernetes</a></strong><br>
+        从 Mac 直连或经 SSH 跳板机接入 Kubernetes 集群，同屏查看 Pod YAML 和实时日志。<br>
+        <sub>A native macOS Kubernetes client with per-cluster SSH tunnels and Pod YAML alongside live logs.</sub>
+      </td>
+      <td width="236">
+        <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-arm64" title="下载 macOS Apple 芯片 · DMG">macOS Apple 芯片</a> · <a href="https://vibecodingworks.github.io/.github/?latest=macubernetes/macos-x64" title="下载 macOS Intel · DMG">Intel</a><br>
+        <sub>预览版 · macOS 15+ · <a href="https://github.com/vibecodingworks/macubernetes/releases">发布记录&nbsp;↗</a></sub>
+      </td>
+    </tr>
+    <tr>
       <td align="center" width="105"><a href="https://github.com/vibecodingworks/open-clipboard"><img width="62" src="https://raw.githubusercontent.com/vibecodingworks/.github/main/profile/assets/clipboard.svg" alt="Open Clipboard"></a><br><sub><a href="https://github.com/vibecodingworks/open-clipboard/blob/main/Docs/history-panel.gif">Demo&nbsp;↗</a></sub></td>
       <td width="516">
         <strong><a href="https://github.com/vibecodingworks/open-clipboard">Open Clipboard</a></strong><br>
