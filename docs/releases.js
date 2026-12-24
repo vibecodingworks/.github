@@ -1,7 +1,7 @@
 // Only these project/target pairs can initiate a download.
 export const projects = new Map([
   ['macubernetes', {
-    name: 'Macubernetes', channel: 'preview',
+    name: 'Macubernetes', channel: 'stable',
     iconUrl: 'https://raw.githubusercontent.com/vibecodingworks/macubernetes/main/docs/macubernetes.png',
     packages: {
       'macos-arm64': ['macOS · Apple 芯片', /^Macubernetes-[\w.+-]+-macOS-arm64\.dmg$/i],

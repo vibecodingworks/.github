@@ -37,16 +37,16 @@ test('does not confuse architectures, OSes, checksums, failed uploads or incompl
   assert.equal(selectAsset(getTarget('opennavicat/macos-x64'), releases).release.tag_name, 'v5');
 });
 
-test('selects the Macubernetes preview DMG for each Mac architecture', () => {
+test('selects stable Macubernetes DMGs by architecture and ignores newer previews', () => {
   const apple = getTarget('macubernetes/macos-arm64');
   const intel = getTarget('macubernetes/macos-x64');
-  const armDmg = release(5, 'Macubernetes-0.4.0-rc.5-macOS-arm64.dmg', apple.releases);
-  const intelDmg = release(5, 'Macubernetes-0.4.0-rc.5-macOS-x86_64.dmg', intel.releases);
-  const newerStable = release(6, 'Macubernetes-0.4.0-macOS-arm64.dmg', apple.releases);
-  const releases = [{ ...armDmg, assets: [...armDmg.assets, ...intelDmg.assets] },
-    { ...newerStable, prerelease: false }];
-  assert.equal(selectAsset(apple, releases).asset, armDmg.assets[0]);
-  assert.equal(selectAsset(intel, releases).asset, intelDmg.assets[0]);
+  const armDmg = release(1, 'Macubernetes-0.4.2-macOS-arm64.dmg', apple.releases);
+  const intelDmg = release(1, 'Macubernetes-0.4.2-macOS-x86_64.dmg', intel.releases);
+  const stable = { ...armDmg, prerelease: false, assets: [...armDmg.assets, ...intelDmg.assets] };
+  const preview = release(2, 'Macubernetes-0.4.3-rc.1-macOS-arm64.dmg', apple.releases);
+  assert.equal(selectAsset(apple, [preview, stable]).asset, armDmg.assets[0]);
+  assert.equal(selectAsset(intel, [preview, stable]).asset, intelDmg.assets[0]);
+  assert.equal(selectAsset(apple, [preview]), undefined);
 });
 
 test('accepts GitHub percent-encoding for build metadata', () => {
